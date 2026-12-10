@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://puremoosetrowel.github.io/clip-studio-paint-offline-installer-guide/sitemap.xml
